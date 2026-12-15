@@ -77,7 +77,7 @@ Laporan Praktikum 13: Evaluasi Integrasi AI Generatif pada Aplikasi Web
 1. Identitas
 Nama:Muhammad Randyano
 NIM:20240140271
-Tautan Repository:https://github.com/Kakonoomoide/PAW-ANTARA-WEEK10
+Tautan Repository:[https://github.com/Kakonoomoide/PAW-ANTARA-WEEK10](https://github.com/muhammadrandyano/PAW-Project-GudegGo.git)
 Tanggal Pengujian:16 Desember 2026
 Provider AI:Google Gemini API (`gemini-3.5-flash-lite`)
 
