@@ -9,6 +9,7 @@ const logger = require('./middlewares/logger');
 const apiRoutes = require('./routes/apiRoutes');
 const viewRoutes = require('./routes/viewRoutes');
 const chatRoutes = require('./routes/chat.routes');
+const telegramBot = require('./services/telegram.bot');
 
 const app = express();
 
@@ -36,6 +37,9 @@ if (require.main === module) {
         console.log(`🚀 Server berjalan di http://localhost:${PORT}`);
         console.log('✅ Berhasil terhubung ke database PostgreSQL (gudeg_go)');
         console.log('=========================================');
+
+        // Jalankan Telegram Bot
+        telegramBot.startPolling();
     });
 }
 
