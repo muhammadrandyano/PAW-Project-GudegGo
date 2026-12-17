@@ -169,3 +169,10 @@ Usulan Perbaikan:Menyimpan konfigurasi nama model AI di dalam file `.env` (misal
 
 7. Kesimpulan
 Integrasi AI generatif pada aplikasi web Gudeg Go berjalan efektif dan sesuai konteks data produk di database. Penerapan guardrail terbukti mampu membatasi respons agar tetap fokus pada layanan aplikasi, mekanisme error handling mencegah aplikasi mengalami crash saat API bermasalah, dan performa latensi berada dalam batas wajar untuk kebutuhan asisten virtual.
+
+
+Hasil chat telegram
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 153359" src="https://github.com/user-attachments/assets/7b15faae-f427-4581-bc96-e3b4acfe008b" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-17 154110" src="https://github.com/user-attachments/assets/2e845785-f172-44b8-b6a6-b009b5e616c7" />
+
